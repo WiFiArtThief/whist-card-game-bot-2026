@@ -60,7 +60,7 @@ i.e.
 if you bid 0 and won/make 0 you get 5 point
 if you bid 4 and won/make 3 you lose 1 point
 if you bid 4 and won/make 5 you lose 1 point
-big note if you are the last player to bid in a round then your bid and only bid has a restricktion on it you can bid any number that doesn’t make the sum of everyones bids equal the number of card in your had
+big note if you are the last player to bid in a round then your bid and only bid has a restricktion on it you can bid any number that doesn’t make the sum of everyones bids equal the number of card in your hand, this number your can't bid is given to you as "forbidden_bid"
 i.e. 1
 in a 4 card round, 4 player game. player 1 bids 1 player 2 bids 0 player 3 bids 1 then player 4 can't bid 2 as 1 + 0 + 1 +2 = 4 (the card number for that round)
 i.e. 2
