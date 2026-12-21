@@ -1,7 +1,7 @@
 Welcome to the 2026 whist bot competition
 Overview:
 All competitors will get access to the same repo. I recommend that you run server.py and three of the player.py just to check that everything runs then you can go into player.py and change its functions
-
+to run these files download them then do py server.py this will start the server then in a new terminal to player.py for as many players as you want to test with
 
 places to look at in player.py:
 looks at the functions choose_bid and choose_card as those will be the functions that you want to change as on line 7 where you can set your own name
@@ -40,7 +40,7 @@ If most people haven't finished their bits then the due date will be extended
 
 
 Handing in your bot:
-Send me your bot either over email or discord double check that it can still run and then your done 
+Make sure your bot can connect to server.py then send me your bot either over email or discord double check that it can still run and then your done 
 Ill be running these bots on my laptop it is on windows 11 computer with python 3.11.5
 
 

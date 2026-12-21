@@ -1,1 +1,0 @@
-# whist-card-game-bot-2026
