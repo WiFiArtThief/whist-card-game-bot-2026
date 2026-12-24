@@ -16,7 +16,7 @@ MAX_NAME_LENGTH = 20
  
 SUITS = ["♡", "♢", "♠", "♣"]
 RANKS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K", "A"]
-LOWEST_CARD = {1:"J", 2:"10", 3: "9", 4: "6", 5: "5", 6: "3"}
+LOWEST_CARD = {2:"J", 3: "9", 4: "7", 5: "5", 6: "3"}
  
  
 def card_values(number_of_players):
